@@ -2,8 +2,6 @@
 
 Group project for Artificial Intelligence
 
-Developed by:
-- Xavier Kirlew (2111230)
 
 ## Requirements
 - Python 3.12+
@@ -62,5 +60,6 @@ or
 ```
 python -m flask run
 ```
+
 
 If the app starts successfully, everything should be ok and further development should be smooth
